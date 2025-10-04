@@ -1,9 +1,7 @@
-package users;
-
-import users.models.User;
-import users.useCases.UserUseCase;
 
 import java.util.Scanner;
+import users.models.User;
+import users.useCases.UserUseCase;
 
 public class Main {
     public static void main(String[] args) {
